@@ -1,0 +1,5 @@
+Detective|Result|Credibility|Turns_Left|Culprit|Date
+Agent_007|LOSE|0|05|Servant|11-10-26
+Insp.Jamshad|WIN|35|07|Partner_2|10-10-26
+Mr.Toby|WIN|95|23|Partner_2|29-11-26
+Ms.Celine|WIN|80|20|Partner_1|29-11-26

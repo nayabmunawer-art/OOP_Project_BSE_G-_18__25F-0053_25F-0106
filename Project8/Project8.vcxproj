@@ -121,6 +121,8 @@
     <Text Include="..\..\..\..\..\Downloads\characters.txt" />
     <Text Include="..\..\..\..\..\Downloads\clue.txt" />
     <Text Include="..\..\..\..\..\Downloads\locations.txt" />
+    <Text Include="..\..\..\..\..\Downloads\rules.txt" />
+    <Text Include="..\..\..\..\..\Downloads\scoreBoard.txt" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

@@ -29,16 +29,22 @@
   </ItemGroup>
   <ItemGroup>
     <Text Include="..\..\..\..\..\Downloads\about.txt">
-      <Filter>Resource Files</Filter>
+      <Filter>Source Files</Filter>
     </Text>
     <Text Include="..\..\..\..\..\Downloads\characters.txt">
-      <Filter>Resource Files</Filter>
-    </Text>
-    <Text Include="..\..\..\..\..\Downloads\clue.txt">
-      <Filter>Resource Files</Filter>
+      <Filter>Source Files</Filter>
     </Text>
     <Text Include="..\..\..\..\..\Downloads\locations.txt">
-      <Filter>Resource Files</Filter>
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="..\..\..\..\..\Downloads\clue.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="..\..\..\..\..\Downloads\scoreBoard.txt">
+      <Filter>Source Files</Filter>
+    </Text>
+    <Text Include="..\..\..\..\..\Downloads\rules.txt">
+      <Filter>Source Files</Filter>
     </Text>
   </ItemGroup>
 </Project>
